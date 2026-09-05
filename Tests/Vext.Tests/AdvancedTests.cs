@@ -21,6 +21,7 @@ namespace Vext.Tests
             AssertVariable(state, result.VariableMap, "i", 1);
             AssertVariable(state, result.VariableMap, "j", 9);
             AssertVariable(state, result.VariableMap, "k", -5);
+            AssertVariable(state, result.VariableMap, "l", false);
         }
 
         [Fact]

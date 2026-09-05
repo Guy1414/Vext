@@ -2,8 +2,6 @@ using Vext.Compiler;
 using Vext.Runtime;
 using Vext.Shared.Runtime;
 
-
-
 namespace Vext.Tests
 {
     [CollectionDefinition("VextTests")]
