@@ -5,6 +5,10 @@
   "publisher": "guy1414",
   "license": "MIT",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Guy1414/Vext.git"
+  },
   "engines": {
     "vscode": "^1.75.0"
   },
